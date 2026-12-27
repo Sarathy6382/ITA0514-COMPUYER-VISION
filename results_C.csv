@@ -1,0 +1,31 @@
+image,batch,truth,decision,reason,repeat,ms_B,ms_C
+strip_01.png,white,wrong_colour,REJECT,colour #6,REJECT,4.83,150.66
+strip_02.png,yellow,broken,REJECT,broken #8,REJECT,1.96,62.73
+strip_03.png,pink,good,ACCEPT,,ACCEPT,2.7,71.97
+strip_04.png,white,good,ACCEPT,,ACCEPT,2.04,60.06
+strip_05.png,yellow,good,ACCEPT,,ACCEPT,1.84,60.22
+strip_06.png,pink,speck,ACCEPT,,ACCEPT,2.1,62.94
+strip_07.png,white,missing,REJECT,missing #3,REJECT,1.9,61.59
+strip_08.png,yellow,good,ACCEPT,,ACCEPT,1.95,64.65
+strip_09.png,pink,smudge,REJECT,smudge,REJECT,2.53,63.04
+strip_10.png,white,wrong_colour,REJECT,colour #10,REJECT,2.02,63.37
+strip_11.png,yellow,smudge,REJECT,smudge,REJECT,1.89,62.46
+strip_12.png,pink,speck,ACCEPT,,ACCEPT,1.96,63.71
+strip_13.png,white,pinhole,REJECT,pinhole,REJECT,1.92,63.71
+strip_14.png,yellow,smudge,REJECT,smudge,REJECT,1.92,63.33
+strip_15.png,pink,good,ACCEPT,,ACCEPT,1.93,63.55
+strip_16.png,white,broken,REJECT,broken #1,REJECT,2.04,67.32
+strip_17.png,yellow,missing,REJECT,missing #2,REJECT,1.83,63.21
+strip_18.png,pink,good,ACCEPT,,ACCEPT,1.91,63.06
+strip_19.png,white,good,ACCEPT,,ACCEPT,1.98,62.66
+strip_20.png,yellow,good,ACCEPT,,ACCEPT,2.72,77.1
+strip_21.png,pink,good,ACCEPT,,ACCEPT,1.91,65.52
+strip_22.png,white,good,ACCEPT,,ACCEPT,2.04,64.0
+strip_23.png,yellow,good,ACCEPT,,ACCEPT,2.0,63.07
+strip_24.png,pink,missing,REJECT,missing #5,REJECT,2.0,64.36
+strip_25.png,white,broken,REJECT,broken #1,REJECT,1.86,64.79
+strip_26.png,yellow,wrong_colour,REJECT,colour #9,REJECT,1.97,64.57
+strip_27.png,pink,missing,REJECT,missing #10,REJECT,1.89,63.23
+strip_28.png,white,pinhole,REJECT,pinhole,REJECT,1.99,63.67
+strip_29.png,yellow,good,ACCEPT,,ACCEPT,1.88,63.56
+strip_30.png,pink,broken,REJECT,broken #1,REJECT,2.22,63.6
